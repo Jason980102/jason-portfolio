@@ -2,20 +2,35 @@
     "profile": {
         "name": "Jason Chen",
         "location": "New York, NY",
-        "current_status": "M.S. Computer Science student at NYU Courant",
-        "headline": "AI Systems · Cloud Computing · Full-Stack Development",
-        "summary": "I build AI-powered applications, cloud-based systems, and scalable backend services that combine machine learning, data pipelines, and modern software engineering.",
-        "about": "My work focuses on building useful systems across AI, backend engineering, and cloud deployment. I am especially interested in projects that combine machine learning, APIs, data pipelines, and clean user-facing interfaces.",
+        "current_status": "M.S. in Computer Science at NYU Courant - Expected December 2026",
+        "headline": "Software & AI Engineer",
+        "summary": "I build intelligent software systems, AI-powered applications, and high-performance computing solutions, with a focus on practical engineering and real-world impact.",
+        "about": "My technical background spans software engineering, artificial intelligence, GPU computing, computer vision, backend systems, and cloud infrastructure. I enjoy turning complex technical problems into practical, reliable applications.",
         "email": "jason980102@gmail.com",
         "github": "https://github.com/Jason980102",
         "linkedin": "https://www.linkedin.com/in/jason-chen-030669381/",
         "resume_file": "/Jason_Chen_Resume.pdf",
         "interests": [
-            "AI Engineering",
             "Software Engineering",
-            "Cloud Computing",
+            "AI Engineering",
             "Machine Learning",
+            "Forward Deployed Engineering",
+            "GPU Computing",
+            "Cloud Computing",
             "Backend Development"
+        ],
+        "availability": {
+            "status": "Open to Work",
+            "employment_type": "Full-time",
+            "career_level": "New Graduate",
+            "location": "New York City",
+            "open_to_relocation": true
+        },
+        "target_roles": [
+            "Software Engineer",
+            "AI Engineer",
+            "ML Engineer",
+            "Forward Deployed Engineer"
         ]
     },
     "education": [
@@ -24,7 +39,7 @@
             "institute": "Courant Institute of Mathematical Sciences",
             "degree": "Master of Science in Computer Science",
             "start": "September 2025",
-            "end": "Present"
+            "end": "December 2026 (Expected)"
         },
         {
             "school": "University of Taipei",

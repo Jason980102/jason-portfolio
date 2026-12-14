@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowUpRight, ChevronDown } from "lucide-react";
 
 type Project = {
@@ -58,6 +59,16 @@ export default function ProjectsTimeline({ projects }: { projects: Project[] }) 
                     {project.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}
                   </ul>
                 </details>
+                <div className="mt-5">
+                  <Link
+                    href={`/projects/${project.id}`}
+                    className="inline-flex items-center gap-2 rounded-lg border border-cyan-500/30 bg-cyan-500/10 px-4 py-2 text-sm font-medium text-cyan-300 transition hover:bg-cyan-500/20"
+                  >
+                    View Project Details
+                    <ArrowUpRight className="h-4 w-4" />
+                  </Link>
+                </div>
+
                 {project.github && <a href={project.github} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-cyan-300 hover:text-cyan-200">View on GitHub <ArrowUpRight aria-hidden="true" className="h-4 w-4" /></a>}
               </article>
             </li>
