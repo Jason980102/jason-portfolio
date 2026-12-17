@@ -1,3 +1,5 @@
+import FeaturedProjects from "@/components/FeaturedProjects";
+import Image from "next/image";
 import React from "react";
 import AIChat from "@/components/AIChat";
 import ProjectsTimeline from "@/components/ProjectsTimeline";
@@ -75,12 +77,21 @@ export default function Portfolio() {
   return (
     <main className="min-h-screen bg-slate-950 text-slate-100">
       {/* Hero */}
-      <section className="mx-auto grid min-h-screen max-w-6xl items-center gap-8 px-6 py-20 md:grid-cols-[1.15fr_0.85fr] md:gap-6 lg:px-4">
+      <section className="mx-auto grid min-h-[calc(100svh-4rem)] max-w-6xl items-center gap-8 px-6 py-20 md:grid-cols-[1.15fr_0.85fr] md:gap-6 lg:px-4">
         <div>
-          <div className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-slate-700 bg-slate-900/70 px-4 py-2 text-sm text-slate-300">
-            <MapPin className="h-4 w-4" />
+          <div className="mb-8 flex flex-wrap items-center gap-3">
+            <div className="inline-flex min-h-10 items-center gap-2 rounded-full border border-slate-700 bg-slate-900/70 px-4 py-2 text-sm text-slate-300">
+              <MapPin className="h-4 w-4 shrink-0" />
+              {profile.location}
+            </div>
 
-            {profile.location} · MSCS @ NYU Courant
+            <div className="inline-flex min-h-10 items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-4 py-2 text-sm font-medium text-emerald-400">
+              <span className="relative flex h-2 w-2 shrink-0">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60 motion-reduce:animate-none" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
+              </span>
+              Open to Full-Time Opportunities
+            </div>
           </div>
 
           <div className="flex items-center gap-4">
@@ -88,20 +99,48 @@ export default function Portfolio() {
               {profile.name}
             </h1>
 
-            <img
+            <Image
+              width={80}
+              height={80}
               src="/images/profilepic.jpg"
               alt={profile.name}
               className="h-20 w-20 rounded-full border border-slate-700 object-cover shadow-2xl md:hidden"
             />
           </div>
 
-          <p className="mt-6 max-w-3xl text-xl leading-8 text-slate-300 md:text-2xl">
+          <p className="mt-4 text-xl font-medium tracking-tight text-cyan-300 md:text-2xl">
             {profile.headline}
           </p>
 
-          <p className="mt-6 max-w-3xl text-base leading-7 text-slate-400 md:text-lg">
+          <div className="mt-3 space-y-1">
+            <p className="text-base font-medium text-slate-300">
+              M.S. Computer Science &middot; NYU Courant
+            </p>
+            <p className="text-sm text-slate-400">
+              Expected Graduation: December 2026
+            </p>
+          </div>
+
+          <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-400 md:text-lg">
             {profile.summary}
           </p>
+
+          <div className="mt-7">
+            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">
+              Seeking New Grad Roles
+            </p>
+
+            <div className="flex flex-wrap gap-2">
+              {profile.target_roles.map((role) => (
+                <span
+                  key={role}
+                  className="rounded-lg border border-slate-700 bg-slate-900/60 px-3 py-1.5 text-sm text-slate-300 transition hover:border-cyan-500/50 hover:text-cyan-300"
+                >
+                  {role}
+                </span>
+              ))}
+            </div>
+          </div>
 
           <div className="mt-8 flex flex-wrap gap-4">
             <a
@@ -161,13 +200,17 @@ export default function Portfolio() {
         </div>
 
         <div className="hidden justify-center md:flex">
-          <img
+          <Image
+            width={320}
+            height={320}
             src="/images/profilepic.jpg"
             alt={profile.name}
             className="h-72 w-72 rounded-full border border-slate-700 object-cover shadow-2xl lg:h-80 lg:w-80"
           />
         </div>
       </section>
+
+      <FeaturedProjects projects={projects} />
 
       <ProjectsTimeline projects={projects} />
 
