@@ -126,11 +126,11 @@
     "projects": [
         {
             "id": "ado-fan-hub",
-            "name": "Ado Fan Hub (In Development)",
+            "name": "Ado Fan Hub",
             "category": [
-                "Mobile",
-                "Full Stack",
-                "In Development"
+                "Mobile Application",
+                "Full-Stack Development",
+                "Personal Project"
             ],
             "technologies": [
                 "React Native",
@@ -138,70 +138,81 @@
                 "TypeScript",
                 "Expo Router"
             ],
-            "description": "Developing a free, unofficial, mobile-first fan companion for iOS, Android, and Web. The project is in early development; news aggregation, notifications, merchandise tracking, and multilingual interfaces are planned features, not a launched service.",
+            "description": "An unofficial mobile fan companion application prototype. Further development and public release are currently paused because the necessary content authorization has not been obtained.",
             "highlights": [
-                "Initialized an Expo mobile application and verified its Web development environment",
-                "Planning official news updates, concert reminders, merchandise release and restock tracking, and personalized notifications",
-                "Planning Japanese, English, and Traditional Chinese interfaces with region and time zone preferences",
-                "FastAPI and PostgreSQL or Supabase are planned backend options; mobile device testing and a public beta remain on the roadmap"
+                "Established an early-stage cross-platform application prototype.",
+                "Explored mobile application architecture and fan companion features.",
+                "Further development is on hold pending appropriate content authorization."
             ],
             "start": "2026-10",
             "end": "Present",
-            "status": "In development"
+            "status": "Paused",
+            "featured": false
         },
         {
             "id": "audio-visual-video-reasoning",
-            "name": "Audio-Visual Reasoning for Video Understanding",
+            "name": "Audio-Visual Reasoning Benchmark for Multimodal AI",
             "category": [
                 "Computer Vision",
                 "Multimodal AI",
-                "Research"
+                "Dataset Engineering",
+                "AI Research"
             ],
             "technologies": [
-                "Qwen3-Omni-30B",
-                "video-SALMONN 2",
-                "VGGSound",
-                "AVQA",
-                "AVE",
-                "LoRA (planned)"
+                "Python",
+                "Multimodal LLMs",
+                "WorldSense",
+                "AV-SpeakerBench",
+                "EPIC-KITCHENS",
+                "JSONL",
+                "NYU HPC"
             ],
-            "description": "An ongoing NYU Computer Vision research project investigating how multimodal models combine visual and auditory evidence, especially when sound sources are off-screen or occluded and temporal alignment is essential. Benchmarking and improvement methods are planned; no completed results are claimed.",
+            "description": "A graduate-level research project focused on evaluating multimodal AI systems through benchmark tasks that require both auditory and visual evidence, including cross-modal understanding and temporal reasoning.",
             "highlights": [
-                "Planning error analysis of visual shortcuts, hallucinations, unseen sound sources, and audio-visual temporal relationships",
-                "Planning comparisons of audio-plus-video, video-only, audio-only, and mismatched or time-shifted audio conditions",
-                "Planning a curated or synthesized evaluation set organized by identified failure cases",
-                "Exploring training-free alignment and evidence reconciliation, alongside potential LoRA fine-tuning and representation analysis"
+                "Developed dataset filtering and question validation tools.",
+                "Implemented checks for duplicate questions, duplicate choices, and audio-visual dependencies.",
+                "The team assembled a filtered collection of 2,326 audio-visual questions from WorldSense and AV-SpeakerBench.",
+                "Processed 876 EPIC-KITCHENS T1 benchmark items.",
+                "Prepared 2,628 evaluation trials covering before, during, and after audio events.",
+                "Utilized NYU high-performance computing resources for benchmark processing."
             ],
             "start": "2026-09",
-            "end": "Present",
-            "status": "In development"
+            "end": "2026-12",
+            "status": "Completed",
+            "github": "https://github.com/binomial14/cv_final",
+            "featured": true
         },
         {
             "id": "llm-cuda-config-optimizer",
-            "name": "LLM-Based CUDA Configuration Optimizer (In Progress)",
+            "name": "LLM-Based CUDA Configuration Optimizer",
             "category": [
-                "AI",
                 "GPU Computing",
-                "Course Project",
-                "In Progress"
+                "AI Systems",
+                "Performance Engineering"
             ],
             "technologies": [
                 "CUDA",
                 "C/C++",
                 "Python",
-                "NVIDIA GPUs",
-                "LLMs"
+                "NVIDIA Nsight",
+                "Qwen2.5",
+                "DeepSeek-Coder",
+                "Ollama"
             ],
-            "description": "An NYU GPUs: Architecture and Programming team project investigating whether LLMs can recommend effective CUDA grid and block launch configurations. The work is in progress; experimental results have not yet been reported in the project README.",
+            "description": "A graduate-level engineering project investigating the effectiveness of large language models in optimizing CUDA kernel launch configurations through automated benchmarking, correctness validation, and GPU performance analysis.",
             "highlights": [
-                "Planning an automated workflow comparing LLM launch recommendations with empirical configuration sweeps",
-                "Targeting at least 20 CUDA benchmark programs across multiple problem sizes; this is the planned evaluation scope",
-                "Studying how kernel code, problem size, GPU specifications, and prompt detail affect recommendations",
-                "Planning runtime and performance-gap analysis using the NYU CIMS CUDA computing environment"
+                "Developed an automated framework for CUDA configuration benchmarking and validation.",
+                "Evaluated three prompt strategies using Qwen2.5 and DeepSeek-Coder.",
+                "Conducted experiments on NVIDIA RTX 2080 Ti and RTX 4070 GPUs.",
+                "Compared candidate configurations against reference baselines on the same GPU.",
+                "Obtained 29 valid configurations in the Qwen experiments: 11 faster, 4 matching, and 14 slower than their baselines.",
+                "Analyzed hardware constraints, invalid configurations, and performance trade-offs."
             ],
             "start": "2026-09",
-            "end": "Present",
-            "status": "In development"
+            "end": "2026-12",
+            "status": "Completed",
+            "github": "https://github.com/Jason980102/llm-cuda-config-optimizer",
+            "featured": true
         },
         {
             "id": "ai-secure-software-advisor",
@@ -230,7 +241,8 @@
             "github": "https://github.com/Jason980102/ai-secure-software-advisor",
             "start": "2026-08",
             "end": "Present",
-            "status": "In development"
+            "status": "In development",
+            "featured": false
         },
         {
             "id": "ai-portfolio-assistant",
@@ -259,7 +271,8 @@
             "github": "https://github.com/Jason980102/jason-portfolio",
             "start": "2026-08",
             "end": "2026-08",
-            "status": "Completed"
+            "status": "Completed",
+            "featured": true
         },
         {
             "id": "subway-congestion-platform",
@@ -285,7 +298,8 @@
             "github": "https://github.com/Jason980102/subway-congestion-platform",
             "start": "2026-05",
             "end": "2026-08",
-            "status": "Completed"
+            "status": "Completed",
+            "featured": false
         },
         {
             "id": "cloud-taekwondo",
@@ -318,7 +332,8 @@
             "github": "https://github.com/Jason980102/cloud-mediapipe-pose-analysis",
             "start": "2026-03",
             "end": "2026-05",
-            "status": "Completed"
+            "status": "Completed",
+            "featured": false
         },
         {
             "id": "promotions-microservice",
@@ -353,7 +368,8 @@
             "github": "https://github.com/CSCI-GA-2820-SP26-003/promotions",
             "start": "2026-03",
             "end": "2026-05",
-            "status": "Completed"
+            "status": "Completed",
+            "featured": false
         },
         {
             "id": "imdb-youtube-analytics",
@@ -379,7 +395,8 @@
             ],
             "start": "2025-09",
             "end": "2025-12",
-            "status": "Completed"
+            "status": "Completed",
+            "featured": false
         },
         {
             "id": "nstc-research",
@@ -404,7 +421,8 @@
             ],
             "start": "2024-07",
             "end": "2025-02",
-            "status": "Completed"
+            "status": "Completed",
+            "featured": false
         },
         {
             "id": "human-activity-recognition",
@@ -428,7 +446,31 @@
             ],
             "start": "2023-09",
             "end": "2023-12",
-            "status": "Completed"
+            "status": "Completed",
+            "featured": false
+        },
+        {
+            "id": "ring-camera",
+            "name": "Ring Camera Application",
+            "category": [
+                "IoT",
+                "Mobile Development",
+                "Product Development"
+            ],
+            "technologies": [
+                "Ring Camera Devices"
+            ],
+            "description": "A shortlisted application proposal exploring new user experiences involving Ring camera devices. The project is preparing for further technical development.",
+            "highlights": [
+                "Application proposal shortlisted.",
+                "Preparing application requirements and system design.",
+                "Exploring authorized and technically feasible camera integrations.",
+                "Implementation and validation are planned for the next development stage."
+            ],
+            "start": "2026-12",
+            "end": "Present",
+            "status": "Proposal Shortlisted",
+            "featured": true
         }
     ]
 }

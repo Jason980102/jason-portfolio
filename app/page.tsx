@@ -1,3 +1,4 @@
+import FeaturedProjects from "@/components/FeaturedProjects";
 import Image from "next/image";
 import React from "react";
 import AIChat from "@/components/AIChat";
@@ -208,6 +209,8 @@ export default function Portfolio() {
           />
         </div>
       </section>
+
+      <FeaturedProjects projects={projects} />
 
       <ProjectsTimeline projects={projects} />
 
